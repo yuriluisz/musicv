@@ -1,0 +1,38 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyd
+*.pyo
+*.so
+*.egg-info/
+build/
+dist/
+
+# Virtual envs
+.venv/
+venv/
+env/
+.conda/
+
+# Editor
+.vscode/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Project outputs
+outputs/
+*.mid
+*.wav
+*.mp4
+*.avi
+*.mov
+*.mkv
+
+# SoundFonts
+*.sf2
+
+# Env files
+.env
+.env.*
